@@ -1,4 +1,7 @@
 # Analyseren 
+
+In Miro hebben we met de klas een overzicht gemaakt van wat er allemaal hoort bij elke fase van de development lifecycle.
+
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/e6db2d1f-6c57-4181-bb98-141c1953952f)
 
 
