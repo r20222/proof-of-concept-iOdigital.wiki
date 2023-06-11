@@ -85,3 +85,7 @@ Het kan zijn dat je bijvoorbeeld even wilt testen of de route goed is naar de js
 <h2>JSON Data:</h2>
 <pre><%= JSON.stringify(data, null, 2) %></pre>
 ```
+
+## text-wrap:balance
+
+Op de CSS days heb ik geleerd over `text-wrap:balance`. Dankzij deze nieuwe property en value kan je text netjes gelijk aan elkaar uitlijnen. Hierdoor is het makkelijker te lezen en kan het er mooier uitzien.
