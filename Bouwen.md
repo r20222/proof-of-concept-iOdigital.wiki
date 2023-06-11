@@ -47,3 +47,15 @@ In het Json bestand dat we hadden gekregen stond de volgende waarde: `"startDate
      </p>
   </section>
 ```
+
+## text-decoration: underline;
+
+Ik wilde graag de kopjes van elke article een underline geven, maar ik wilde een underline die net even iets langer is dan de text. Ik heb hier het antwoord gevonden: [stackoverflow](https://stackoverflow.com/questions/51521478/how-to-change-the-length-position-of-text-decorationunderline).
+Ik heb nu gewoon een border-bottom gegeven. Bekijk de onderstaande code:
+
+```CSS
+article > h3{
+    border-bottom: 2px solid #68B0AB;
+    width:50%;
+}
+```
