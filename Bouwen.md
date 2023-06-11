@@ -75,3 +75,13 @@ article > h3{
     width:50%;
 }
 ```
+
+## Hele json weergeven op pagina
+
+Het kan zijn dat je bijvoorbeeld even wilt testen of de route goed is naar de json, en je de data kan ophalen. Met de volgende code kan je het hele bestand laten letterlijk laten weergeven:
+
+```EJS
+<!-- de code hieronder geeft de hele json weer -->
+<h2>JSON Data:</h2>
+<pre><%= JSON.stringify(data, null, 2) %></pre>
+```
