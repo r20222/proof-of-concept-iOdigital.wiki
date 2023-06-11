@@ -48,6 +48,22 @@ In het Json bestand dat we hadden gekregen stond de volgende waarde: `"startDate
   </section>
 ```
 
+Omdat ik eigenlijk alleen de maand en het jaar wilde laten weergeven heb ik de volgende code gebruikt. Ook hierbij heeft chatgpt mij geholpen:
+
+```EJS
+<% const timestamp = experience.startDate %>
+<% const date = new Date(timestamp * 1000); %>
+
+        <section>
+            <h4><%- experience.role %> at <%- experience.company %></h4>
+            <h5><%= date.toLocaleString('en-US', { month: 'long' }) %> <%= date.getFullYear() %></h5>
+            <p>
+                <%- experience.description %>
+            </p>
+        </section>
+```
+In deze code gebruikt ik `.toLocaleString('en-US', { month: 'long' })` om in het engels alleen de maand weer te geven. Ik gebruik `.getFullYear()` om het volledige jaartal weer te geven.
+
 ## text-decoration: underline;
 
 Ik wilde graag de kopjes van elke article een underline geven, maar ik wilde een underline die net even iets langer is dan de text. Ik heb hier het antwoord gevonden: [stackoverflow](https://stackoverflow.com/questions/51521478/how-to-change-the-length-position-of-text-decorationunderline).
