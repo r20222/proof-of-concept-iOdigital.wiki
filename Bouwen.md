@@ -64,7 +64,7 @@ Omdat ik eigenlijk alleen de maand en het jaar wilde laten weergeven heb ik de v
 ```
 In deze code gebruikt ik `.toLocaleString('en-US', { month: 'long' })` om in het engels alleen de maand weer te geven. Ik gebruik `.getFullYear()` om het volledige jaartal weer te geven.
 
-## text-decoration: underline;
+## text-decoration: underline; - border-bottom
 
 Ik wilde graag de kopjes van elke article een underline geven, maar ik wilde een underline die net even iets langer is dan de text. Ik heb hier het antwoord gevonden: [stackoverflow](https://stackoverflow.com/questions/51521478/how-to-change-the-length-position-of-text-decorationunderline).
 Ik heb nu gewoon een border-bottom gegeven. Bekijk de onderstaande code:
