@@ -7,6 +7,7 @@ In Miro hebben we met de klas een overzicht gemaakt van wat er allemaal hoort bi
 ## cyclic.sh
 
 Het leek mij het handigste om de website te integreren op cyclic.sh. Het integreren lijkt goed te zijn gegaan, maar helaas krijg ik een error te zien:
+
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/b78b85bd-87f4-4989-bc47-4d5800bebdca)
 
 Ik moet nog gaan uitzoeken hoe dit komt, want op mijn locale host werkt het prima.
