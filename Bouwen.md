@@ -5,7 +5,7 @@ In Miro hebben we met de klas een overzicht gemaakt van wat er allemaal hoort bi
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/384c827e-44cb-4883-a06e-7b9e304db7d2)
 
 
-## @support
+## @support (progressive enhancement)
 
 Tijdens de CSS Days heb ik geleerd over het gebruik van @support. Het leek mij leuk om hier gelijk mee te gaan oefenen. Door @support te gebruiken hou ik gelijk rekening met mensen die nog een hele oude browser hebben. Door dit te gebruiken ben ik bezig met progressive enhancement toe te passen. In mijn geval heb ik het gebruikt voor flexbox. Bekijk de onderstaande code.
 
@@ -30,3 +30,20 @@ Tijdens de CSS Days heb ik geleerd over het gebruik van @support. Het leek mij l
   }
 ```
 Als de browser geen flexbox ondersteunt wordt er teruggevallen op float waardoor het logo alsnog recht in het scherm zal staan. De layout is voor zowel met als zonder flexbox bijna 100% hetzelfde.
+
+## Unix Time Stamp
+
+In het Json bestand dat we hadden gekregen stond de volgende waarde: `"startDate": 1569839564,`. Ik snapte niet hoe dit een datum kon zijn. Ik vroeg het aan chatgpt en die heeft mij uitgelegd dat het om een unix time stamp gaat. Dit word altijd in seconde weergegeven. Het is het aantal seconden die zijn verstreken sinds 1 januari 1970. Omdat Javascript met miliseconden werkt moest ik het vermenigvuldigen met 1000. Daarna kon ik de correcte datum laten weergeven met `toDateString()`. Bekijk de onderstaande code:
+
+```EJS
+<% const timestamp = project.startDate %>
+<% const date = new Date(timestamp * 1000); %>
+        
+  <section>
+     <h4><%- project.role %> at <%- project.company %></h4>
+     <h5><%= date.toDateString() %> - present</h5>
+     <p>
+       <%- project.description %>
+     </p>
+  </section>
+```
