@@ -153,4 +153,4 @@ Dan is de hele animatie weg:
 
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/ec6629da-cc84-4ffa-80e9-1e99f32ea2e2)
 
-
+[Bron die ik heb gebruikt om dit te maken](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)
