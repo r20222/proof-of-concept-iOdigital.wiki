@@ -127,3 +127,4 @@ Het leek mij echt een goed idee om elk kopje te kunnen in en uitklappen, dat maa
 ```
 
 [w3schools](https://www.w3schools.com/TAGS/tryit.asp?filename=tryhtml5_details)
+[Hoe ik de marker heb weggehaald](https://stackoverflow.com/questions/60829427/how-to-remove-the-arrow-on-the-side-of-the-summary-element)
