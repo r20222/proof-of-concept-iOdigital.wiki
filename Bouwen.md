@@ -112,3 +112,16 @@ Mensen die als standaard instelling dark mode hebben ingeschakeld in de browser 
     }
 }
 ```
+
+## details & summary (progressive enhanced)
+
+Het leek mij echt een goed idee om elk kopje te kunnen in en uitklappen, dat maak het denk ik overzichtelijker. Ik wist niet goed welke code ik hier het beste voor kon gebruiken. De docent wist dat ik hier het beste de `<details>` en `<summary>` html tags voor kan gebruiken. Dit is echt perfect, precies wat ik wilde maken en helemaal zonder javascript, dus goed progressive enhanced. Bekijk de volgende code:
+
+```EJS
+<details open>
+    <summary>Introduction</summary>
+    <p>
+        <%- data.introduction %>
+    </p>
+</details>
+```
