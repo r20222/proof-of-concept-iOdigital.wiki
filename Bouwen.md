@@ -89,3 +89,26 @@ Het kan zijn dat je bijvoorbeeld even wilt testen of de route goed is naar de js
 ## text-wrap:balance
 
 Op de CSS days heb ik geleerd over `text-wrap:balance`. Dankzij deze nieuwe property en value kan je text netjes gelijk aan elkaar uitlijnen. Hierdoor is het makkelijker te lezen en kan het er mooier uitzien.
+
+## prefers-dark-mode
+
+Mensen die als standaard instelling dark mode hebben ingeschakeld in de browser krijgen vanaf nu ook een echte darkmode te zien. Dit kan dankzij de volgende CSS code:
+
+```CSS
+/* light mode  & dark mode */
+:root{
+    --body-background: #FAF3DD;
+    --header-border-bottom: #68B0AB;
+    --iO-logo-green:#4A7C59;
+    --text-color: black;
+  }
+  
+@media (prefers-color-scheme:dark){
+    :root{
+        --body-background: #040F16;
+        --header-border-bottom: #0094C6;
+        --iO-logo-green:#6FA27D;
+        --text-color: #FAF3DD;
+    }
+}
+```
