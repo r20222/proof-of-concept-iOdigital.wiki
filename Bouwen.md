@@ -125,3 +125,5 @@ Het leek mij echt een goed idee om elk kopje te kunnen in en uitklappen, dat maa
     </p>
 </details>
 ```
+
+[w3schools](https://www.w3schools.com/TAGS/tryit.asp?filename=tryhtml5_details)
