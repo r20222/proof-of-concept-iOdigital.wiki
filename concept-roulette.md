@@ -10,3 +10,8 @@
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/f78906ae-2ec1-4280-99ef-2e60d239481a)
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/4d7bc043-b410-4b72-8c0d-81f3a7bedaf8)
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/c336ebf5-23d3-4f5f-8c71-13c084db374d)
+
+
+snelle schetsen:
+![IMG_20230612_114852 4230](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/45b564f3-f841-4bdd-aed5-c7b67a56f380)
+![IMG_20230612_114903 4229](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/83a3ab7a-51e0-4e05-a518-1f44d27863e8)
