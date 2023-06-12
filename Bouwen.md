@@ -129,3 +129,28 @@ Het leek mij echt een goed idee om elk kopje te kunnen in en uitklappen, dat maa
 [w3schools](https://www.w3schools.com/TAGS/tryit.asp?filename=tryhtml5_details)
 [Hoe ik de marker heb weggehaald](https://stackoverflow.com/questions/60829427/how-to-remove-the-arrow-on-the-side-of-the-summary-element)
 
+## prefers reduced motion (accessibility)
+
+Ik had op de CSS dagen geleerd over reduced motion toevoegen voor mensen die niet houden van bewegingen op het scherm. Daarom heb ik de volgende code toegevoegd en gelijk getest of het werkt door in de instellingen van mijn computer reduced motion aan te zetten. Bekijk de volgende CSS code:
+
+```CSS
+@media (prefers-reduced-motion) {
+        .skills-animation, .skills-animation-container{
+            display:none;
+        }
+    }
+```
+
+Als ik gewoon de animaties aan het staan zie ik het volgende, met de skills die naar links bewegen:
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/155d2c10-2294-47fa-9398-ec2602e6e2e8)
+
+Als de reduced emotion aan staat, door het volgende knopje om te zetten in mijn computer:
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/25580782-af99-462c-8592-1d9abcf866ca)
+
+Dan is de hele animatie weg:
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/ec6629da-cc84-4ffa-80e9-1e99f32ea2e2)
+
+
