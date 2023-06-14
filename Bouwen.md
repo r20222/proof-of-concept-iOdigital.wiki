@@ -29,6 +29,9 @@ Tijdens de CSS Days heb ik geleerd over het gebruik van @support. Het leek mij l
     }
   }
 ```
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/0daf0283-38f8-48af-abb0-94e0d200b863)
+
 Als de browser geen flexbox ondersteunt wordt er teruggevallen op float waardoor het logo alsnog recht in het scherm zal staan. De layout is voor zowel met als zonder flexbox bijna 100% hetzelfde.
 
 ## Unix Time Stamp
@@ -62,6 +65,9 @@ Omdat ik eigenlijk alleen de maand en het jaar wilde laten weergeven heb ik de v
             </p>
         </section>
 ```
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/a2f33f5f-c4ef-4a29-844d-144fd887003d)
+
 In deze code gebruikt ik `.toLocaleString('en-US', { month: 'long' })` om in het engels alleen de maand weer te geven. Ik gebruik `.getFullYear()` om het volledige jaartal weer te geven.
 
 ## text-decoration: underline; - border-bottom
@@ -75,6 +81,9 @@ article > h3{
     width:50%;
 }
 ```
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/c6a80721-4bde-4115-aef9-6239df25e798)
+
 
 ## Hele json weergeven op pagina
 
@@ -113,6 +122,9 @@ Mensen die als standaard instelling dark mode hebben ingeschakeld in de browser 
 }
 ```
 
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/d02fd5af-172b-40c7-9a9d-39c0f611c588)
+
+
 ## details & summary (progressive enhanced)
 
 Het leek mij echt een goed idee om elk kopje te kunnen in en uitklappen, dat maak het denk ik overzichtelijker. Ik wist niet goed welke code ik hier het beste voor kon gebruiken. De docent wist dat ik hier het beste de `<details>` en `<summary>` html tags voor kan gebruiken. Dit is echt perfect, precies wat ik wilde maken en helemaal zonder javascript, dus goed progressive enhanced. Bekijk de volgende code:
@@ -125,6 +137,7 @@ Het leek mij echt een goed idee om elk kopje te kunnen in en uitklappen, dat maa
     </p>
 </details>
 ```
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/91cfd565-1f09-4924-8f41-af7d6b706429)
 
 [w3schools](https://www.w3schools.com/TAGS/tryit.asp?filename=tryhtml5_details)
 [Hoe ik de marker heb weggehaald](https://stackoverflow.com/questions/60829427/how-to-remove-the-arrow-on-the-side-of-the-summary-element)
@@ -162,5 +175,7 @@ Ik wilde een favicon toevoegen. Ik heb dit gedaan met de volgende code:
 ```EJS
  <link rel="icon" type="image/x-icon" href="/favicon.ico">
 ```
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/b6a85a40-a24c-4a75-958e-3d929ac174f7)
 
 de bron die ik heb gebruikt: [w3schools](https://www.w3schools.com/howto/howto_html_favicon.asp)
