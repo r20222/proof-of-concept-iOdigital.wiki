@@ -18,4 +18,3 @@ Datum: 12-6-2023
 
 Ik heb de error gefixt! Het kwam doordat ik het json bestand in het dotenv bestand had gezet. Door het uit de dotenv te halen is de error gefixt.
 
-[live link](https://fuzzy-yak-life-jacket.cyclic.app/)
