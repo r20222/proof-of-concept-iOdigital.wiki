@@ -43,4 +43,22 @@ Ik weet niet precies wat de vraagteken betekend, ik ben er niet gerust op. Na wa
 Ik heb de webpagina getest op een aantal verschillende apparaten en browser. Op mijn eigen laptop met de browsers edge & chrome werk de webpagina zoals ik bedoeld heb. Helaas werkt het niet zoals bedoeld op de browser safari. Hier heeft mijn klasgenoot een issue van gemaakt met een screenshot erbij. 
 [issue safari](https://github.com/r20222/proof-of-concept-iOdigital/issues/10).
 
-Op het de mac van mijn andere klasgenoot heb ik ook getest op de browser safari waarbij het er wel aardig uitzag, maar waar de popover niet werkt waardoor de profiel foto er groot 2x op komt te staan. Dit heb ik niet op kunnen lossen met @support maar door het te controleren in javascript.
+Op het de mac van mijn andere klasgenoot heb ik ook getest op de browser safari waarbij het er wel aardig uitzag, maar waar de popover niet werkt waardoor de profiel foto er groot 2x op komt te staan. Dit heb ik niet op kunnen lossen met @support maar door het te controleren in javascript. Bekijk de onderstaande code:
+
+```JS
+elementSupportsAttribute("popover")
+
+function elementSupportsAttribute(attribute) {
+  var popover = document.querySelectorAll('#my-popover');
+
+  popover.forEach(popover => {
+    if (attribute in popover) {
+      console.log(true);
+  
+    } else {
+      console.log(false);
+   popover.classList.add('popover-not-working')
+    }
+  })
+};
+```
