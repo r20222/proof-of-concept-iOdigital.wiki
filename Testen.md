@@ -6,6 +6,9 @@ In Miro hebben we met de klas een overzicht gemaakt van wat er allemaal hoort bi
 
 ## performance test lighthouse
 
+
+### mobile performance
+
 Hieronder is te zien dat mijn performance score niet zo goed is.
 
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/6dbc2639-e734-45f4-8e96-96786e8f6009)
@@ -15,3 +18,14 @@ Hieronder is te zien dat mijn performance score niet zo goed is.
 Ik ben erachter gekomen dat mijn slechte performance komt door de lottiefiles die ik inlaad in de head. Als ik dit niet doe heb ik de volgende lighthouse performance score:
 
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/dd3ae2dc-0c6e-497c-a38a-6ce04cac6572)
+
+### desktop performance
+
+Met lottiefiles:
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/a45f11ea-5772-4a1d-8fa7-3be4f2732aa5)
+
+Zonder lottiefiles:
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/0f66b936-0df5-45ab-909c-0412b08a43b9)
+
