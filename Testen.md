@@ -36,4 +36,11 @@ De lighthouse accessibility test die ik heb gedaan was helaas zonder succes, ik 
 
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/b5b8471b-5e05-40c0-a645-765e8da918c5)
 
-Ik weet niet precies wat de vraagteken betekend, ik ben er niet gerust op.
+Ik weet niet precies wat de vraagteken betekend, ik ben er niet gerust op. Na wat onderzoek te doen lijkt het met de kleuren te maken te hebben, maar het is heel onduidelijk, en heb het helaas nog niet kunnen oplossen.
+
+## Verschillende apparaten
+
+Ik heb de webpagina getest op een aantal verschillende apparaten en browser. Op mijn eigen laptop met de browsers edge & chrome werk de webpagina zoals ik bedoeld heb. Helaas werkt het niet zoals bedoeld op de browser safari. Hier heeft mijn klasgenoot een issue van gemaakt met een screenshot erbij. 
+[issue safari](https://github.com/r20222/proof-of-concept-iOdigital/issues/10).
+
+Op het de mac van mijn andere klasgenoot heb ik ook getest op de browser safari waarbij het er wel aardig uitzag, maar waar de popover niet werkt waardoor de profiel foto er groot 2x op komt te staan:
