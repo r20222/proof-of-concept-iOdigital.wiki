@@ -43,7 +43,10 @@ Ik weet niet precies wat de vraagteken betekend, ik ben er niet gerust op. Na wa
 Ik heb de webpagina getest op een aantal verschillende apparaten en browser. Op mijn eigen laptop met de browsers edge & chrome werk de webpagina zoals ik bedoeld heb. Helaas werkt het niet zoals bedoeld op de browser safari. Hier heeft mijn klasgenoot een issue van gemaakt met een screenshot erbij. 
 [issue safari](https://github.com/r20222/proof-of-concept-iOdigital/issues/10).
 
-Op het de mac van mijn andere klasgenoot heb ik ook getest op de browser safari waarbij het er wel aardig uitzag, maar waar de popover niet werkt waardoor de profiel foto er groot 2x op komt te staan. Dit heb ik niet op kunnen lossen met @support maar door het te controleren in javascript. Bekijk de onderstaande code:
+Op het de mac van mijn andere klasgenoot heb ik ook getest op de browser safari waarbij het er wel aardig uitzag, maar waar de popover niet werkt waardoor de profiel foto er groot 2x op komt te staan.
+![IMG_20230621_125222 4300](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/65f4c732-3232-48c6-9651-a7c4b1eb3ed4)
+
+Dit heb ik niet op kunnen lossen met @support maar door het te controleren in javascript. Bekijk de onderstaande code:
 
 ```JS
 elementSupportsAttribute("popover")
@@ -62,3 +65,12 @@ function elementSupportsAttribute(attribute) {
   })
 };
 ```
+
+Op m'n telefoon klopt het ook helaas nog niet helemaal, gelukkig heb ik wel het popover probleem kunnen oplossen, maar bij het laden op mijn telefoon komt het plaatje toch nog heel even tevoorschijn:
+
+![Screenshot_20230621_151933_com duckduckgo mobile android 4299](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/a0d5789c-191f-48c5-a7ed-e1465cbdc3ed)
+
+Ook klopt de tekst kleur in de skills animatie banner niet:
+ 
+![Screenshot_20230621_151928_com duckduckgo mobile android 4298](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/d0fc26a6-00ac-41aa-b166-6f51d3b3d162)
+
