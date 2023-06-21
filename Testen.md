@@ -29,3 +29,11 @@ Zonder lottiefiles:
 
 ![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/0f66b936-0df5-45ab-909c-0412b08a43b9)
 
+
+## Accessibility test
+
+De lighthouse accessibility test die ik heb gedaan was helaas zonder succes, ik kreeg een vraagteken te zien:
+
+![image](https://github.com/r20222/proof-of-concept-iOdigital/assets/101579892/b5b8471b-5e05-40c0-a645-765e8da918c5)
+
+Ik weet niet precies wat de vraagteken betekend, ik ben er niet gerust op.
